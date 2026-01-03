@@ -1,0 +1,113 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.titulo {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #2c3e50;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+}
+
+.table thead th {
+  background-color: #2f3640;
+  color: #fff;
+  padding: 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.table td {
+  padding: 14px;
+  border-bottom: 1px solid #ddd;
+  vertical-align: top;
+  font-size: 14px;
+  color: #333;
+}
+
+.table tbody tr:nth-child(even) {
+  background-color: #f4f4f4;
+}
+
+.col-titulo {
+  width: 20%;
+}
+
+.titulo-livro {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.btn-excluir {
+  padding: 6px 12px;
+  background-color: #e74c3c;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.btn-excluir:hover {
+  background-color: #c0392b;
+}
+
+.col-resumo {
+  width: 40%;
+  line-height: 1.4;
+}
+
+.col-editora {
+  width: 15%;
+}
+
+.col-autores {
+  width: 25%;
+}
+
+.col-autores ul {
+  padding-left: 18px;
+  margin: 0;
+}
+
+.col-autores li {
+  margin-bottom: 4px;
+}
+
+.bt-tb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  
+  gap: 12px;
+
+  min-height: 100%;     
+}
+
+.bt-tb .btn {
+  padding: 8px 16px;
+  background-color: #2b4c7e;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.bt-tb .btn:hover {
+  background-color: #2b4c7e;
+  transform: translateY(-1px);
+}
+
+.bt-tb .btn:active {
+  transform: translateY(0);
+}

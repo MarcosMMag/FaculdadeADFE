@@ -1,0 +1,45 @@
+<header class="topbar">
+  <div class="topbar-container">
+    <span class="brand">Cadastro de Dados</span>
+    <nav class="top-links">
+      <a routerLink="/livros" class="btn">Lista de Livros</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page">
+  <h1 class="page-title">Dados do Livro</h1>
+
+  <form class="form-livro" (ngSubmit)="incluir()" #formLivro="ngForm">
+
+    <div class="form-group">
+      <label>Título</label>
+      <input type="text" name="titulo" [(ngModel)]="livro.titulo" required />
+    </div>
+
+    <div class="form-group">
+      <label>Resumo</label>
+      <textarea name="resumo" [(ngModel)]="livro.resumo" required></textarea>
+    </div>
+
+    <div class="form-group">
+      <label>Editora</label>
+      <select name="codEditora" [(ngModel)]="livro.codEditora" required>
+        <option value="">Selecione</option>
+        <option *ngFor="let e of editoras" [ngValue]="e.codEditora">
+          {{ e.nome }}
+        </option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Autores (1 por linha)</label>
+      <textarea name="autores" [(ngModel)]="autoresForm" required></textarea>
+    </div>
+
+    <button type="submit" [disabled]="formLivro.invalid">
+      Salvar Dados
+    </button>
+
+  </form>
+</section>
